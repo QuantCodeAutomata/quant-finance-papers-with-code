@@ -53,6 +53,11 @@ class BuildTest(unittest.TestCase):
     def test_latex_accents_become_letters(self):
         self.assertEqual(build.clean_title(r"P\'olya  and It\^{o}"), "Pólya and Itô")
 
+    def test_verdict_and_date_stay_on_one_line(self):
+        row = build.table([build.to_paper(item(1), {"code": "c", "source": None})]).splitlines()[-1]
+        self.assertIn("| Fully&nbsp;reproduced |", row)
+        self.assertTrue(row.endswith("| 21&nbsp;Dec&nbsp;2026 |"))
+
     def test_title_cannot_break_the_table(self):
         paper = build.to_paper(item(1, title="A | [B](x) $\\alpha$"), {"code": "c", "source": None})
         self.assertIn(r"| A \| \[B\](x) \$\\alpha\$ |", build.table([paper]))

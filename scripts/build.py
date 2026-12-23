@@ -38,6 +38,7 @@ VERDICTS = {
     "INCONCLUSIVE": "Inconclusive",
 }
 NO_TOPIC = "Other"
+MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 # A file name instead of a title, such as "Ssrn 4346906".
 # LaTeX accents, such as P\'olya, and the combining character of each.
 LATEX_ACCENT = re.compile(r"""\\(['`^"~])\{?([A-Za-z])\}?""")
@@ -157,12 +158,23 @@ def cell(text):
     return re.sub(r"([\\|\[\]<>*_`$])", r"\\\1", text)
 
 
+def one_line(text):
+    """GitHub breaks narrow cells at spaces and hyphens; the title column is the one that should wrap."""
+    return text.replace(" ", "&nbsp;")
+
+
+def day(iso):
+    date = datetime.date.fromisoformat(iso)
+    return f"{date.day} {MONTHS[date.month - 1]} {date.year}"
+
+
 def table(papers):
     rows = ["| Paper | Verdict | Code | Report | Analysed |", "| --- | --- | --- | --- | --- |"]
     for paper in papers:
         title = cell(paper["title"])
         title = f"[{title}]({paper['source']})" if paper["source"] else title
-        rows.append(f"| {title} | {paper['verdict']} | [code]({paper['code']}) | [report]({paper['report']}) | {paper['analysed']} |")
+        verdict, analysed = one_line(paper["verdict"]), one_line(day(paper["analysed"]))
+        rows.append(f"| {title} | {verdict} | [code]({paper['code']}) | [report]({paper['report']}) | {analysed} |")
     return "\n".join(rows)
 
 
