@@ -1,11 +1,12 @@
 # Pricing of Securities papers with Python code
 
-51 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 6 fully reproduced, 43 partially reproduced, 2 not reproduced. Updated 2026-12-23.
+52 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 6 fully reproduced, 44 partially reproduced, 2 not reproduced. Updated 2026-12-23.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method](https://arxiv.org/abs/2612.36323v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/what-is-a-robust-stochastic-volatility-model-measure-changes-martingality-and-20261223-094451-499709) | [report](https://qca.limex.pro/file/01a2a246-818c-7e71-a7fa-9bc791598df6--what-is-a-robust-stochastic-volatility-model-measure-changes-martingality-and-a) | 23&nbsp;Dec&nbsp;2026 |
 | [The VIX-Derived Volatility Model: A VIX-first Joint SPX-VIX Framework](https://arxiv.org/abs/2608.01479v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/the-vix-derived-volatility-model-a-vix-first-joint-spx-vix-framework-20261221-060733-600459) | [report](https://qca.limex.pro/file/01a29730-5a1e-7613-b867-0360246a5ef3--the-vix-derived-volatility-model-a-vix-first-joint-spx-vix-framework) | 21&nbsp;Dec&nbsp;2026 |
 | [Model-free barrier hedges under daily execution and finite strikes](https://arxiv.org/abs/2612.31083v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/model-free-barrier-hedges-under-daily-execution-and-finite-strikes-20261221-061001-982144) | [report](https://qca.limex.pro/file/01a29730-585e-7263-8b77-45fd46b9dc40--model-free-barrier-hedges-under-daily-execution-and-finite-strikes) | 21&nbsp;Dec&nbsp;2026 |
 | [Valuing American options and Flexible Forwards contracts in time-dependent models](https://arxiv.org/abs/2606.27335v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/valuing-american-options-and-flexible-forwards-contracts-in-time-dependent-mo-20261218-060540-007942) | [report](https://qca.limex.pro/file/01a287bd-4a74-7a93-85ea-ac60824d4f37--valuing-american-options-and-flexible-forwards-contracts-in-time-dependent-model) | 18&nbsp;Dec&nbsp;2026 |

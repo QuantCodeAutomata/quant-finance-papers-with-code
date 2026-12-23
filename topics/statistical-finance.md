@@ -1,11 +1,12 @@
 # Statistical Finance papers with Python code
 
-57 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 1 fully reproduced, 51 partially reproduced, 4 not reproduced. Updated 2026-12-23.
+58 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 1 fully reproduced, 52 partially reproduced, 4 not reproduced. Updated 2026-12-23.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [When Does Averaging Across Scales Work? Estimating the Leverage Effect under Dependent Noise](https://arxiv.org/abs/2505.08654v4) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/when-does-averaging-across-scales-work-estimating-the-leverage-effect-under-d-20261223-094443-423868) | [report](https://qca.limex.pro/file/01a2a246-8646-79b0-9e06-b3c1c598979a--when-does-averaging-across-scales-work-estimating-the-leverage-effect-under-depe) | 23&nbsp;Dec&nbsp;2026 |
 | [Hyperbolic Geometry of Correlation](https://arxiv.org/abs/2612.20289v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/hyperbolic-geometry-of-correlation-20261216-062035-094589) | [report](https://qca.limex.pro/file/01a27d70-ade7-7bc0-9705-d68f2c43955c--hyperbolic-geometry-of-correlation) | 16&nbsp;Dec&nbsp;2026 |
 | Asymmetric Reversals | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/asymmetric-reversals-20261127-104213-527114) | [report](https://qca.limex.pro/file/01a21c96-47fa-7b53-b747-600a0a5b60a1--asymmetric-reversals) | 13&nbsp;Dec&nbsp;2026 |
 | [Fractional distributions and polynomially tilted stable law](https://arxiv.org/abs/2612.12082v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/fractional-distributions-and-polynomially-tilted-stable-law-20261209-064654-570002) | [report](https://qca.limex.pro/file/01a25963-f7b6-70b3-8aee-fcbda6442855--fractional-distributions-and-polynomially-tilted-stable-law) | 9&nbsp;Dec&nbsp;2026 |

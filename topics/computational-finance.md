@@ -1,11 +1,12 @@
 # Computational Finance papers with Python code
 
-56 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 4 fully reproduced, 50 partially reproduced, 2 not reproduced. Updated 2026-12-23.
+57 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 4 fully reproduced, 51 partially reproduced, 2 not reproduced. Updated 2026-12-23.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process](https://arxiv.org/abs/2612.37253v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/brownian-information-and-numerical-complexity-of-markovian-approximations-of-20261223-094828-191927) | [report](https://qca.limex.pro/file/01a2a246-83be-7ab0-9b2e-567f11198838--brownian-information-and-numerical-complexity-of-markovian-approximations-of-the) | 23&nbsp;Dec&nbsp;2026 |
 | [Valuing American options and Flexible Forwards contracts in time-dependent models](https://arxiv.org/abs/2606.27335v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/valuing-american-options-and-flexible-forwards-contracts-in-time-dependent-mo-20261218-060540-007942) | [report](https://qca.limex.pro/file/01a287bd-4a74-7a93-85ea-ac60824d4f37--valuing-american-options-and-flexible-forwards-contracts-in-time-dependent-model) | 18&nbsp;Dec&nbsp;2026 |
 | [The Physical Crash Frontier: What Finite Option Quotes Can and Cannot Reveal](https://arxiv.org/abs/2608.23274v4) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/the-physical-crash-frontier-what-finite-option-quotes-can-and-cannot-reveal-20261211-061132-279794) | [report](https://qca.limex.pro/file/01a263b0-d9f6-7072-a000-fffb2134aaf6--the-physical-crash-frontier-what-finite-option-quotes-can-and-cannot-reveal) | 11&nbsp;Dec&nbsp;2026 |
 | [Nonlinear range accruals under time-dependent local volatility](https://arxiv.org/abs/2612.06837v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/nonlinear-range-accruals-under-time-dependent-local-volatility-20261207-060512-046096) | [report](https://qca.limex.pro/file/01a24f17-3519-7e12-96d1-8d3a485986c9--nonlinear-range-accruals-under-time-dependent-local-volatility) | 7&nbsp;Dec&nbsp;2026 |

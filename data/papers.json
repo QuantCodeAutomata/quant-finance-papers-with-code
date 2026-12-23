@@ -2,6 +2,72 @@
  "updated": "2026-12-23",
  "papers": [
   {
+   "id": "01a2a246-8646-79b0-9e06-b3c1c598979a",
+   "title": "When Does Averaging Across Scales Work? Estimating the Leverage Effect under Dependent Noise",
+   "topics": [
+    "Statistical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-23",
+   "report": "https://qca.limex.pro/file/01a2a246-8646-79b0-9e06-b3c1c598979a--when-does-averaging-across-scales-work-estimating-the-leverage-effect-under-depe",
+   "code": "https://github.com/QuantCodeAutomata/when-does-averaging-across-scales-work-estimating-the-leverage-effect-under-d-20261223-094443-423868",
+   "source": "https://arxiv.org/abs/2505.08654v4"
+  },
+  {
+   "id": "01a2a246-848d-72a1-a75e-d9ab6579302b",
+   "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+   "topics": [
+    "Mathematical Finance"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-23",
+   "report": "https://qca.limex.pro/file/01a2a246-848d-72a1-a75e-d9ab6579302b--concealed-instability-in-an-extended-ornstein-uhlenbeck-process",
+   "code": "https://github.com/QuantCodeAutomata/concealed-instability-in-an-extended-ornsteinuhlenbeck-process-20261223-094250-736568",
+   "source": "https://arxiv.org/abs/2612.37585v1"
+  },
+  {
+   "id": "01a2a246-83be-7ab0-9b2e-567f11198838",
+   "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
+   "topics": [
+    "Computational Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "Medium",
+   "analysed": "2026-12-23",
+   "report": "https://qca.limex.pro/file/01a2a246-83be-7ab0-9b2e-567f11198838--brownian-information-and-numerical-complexity-of-markovian-approximations-of-the",
+   "code": "https://github.com/QuantCodeAutomata/brownian-information-and-numerical-complexity-of-markovian-approximations-of-20261223-094828-191927",
+   "source": "https://arxiv.org/abs/2612.37253v1"
+  },
+  {
+   "id": "01a2a246-8301-7a23-a126-f0a7fcbb91f9",
+   "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
+   "topics": [
+    "Mathematical Finance"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-23",
+   "report": "https://qca.limex.pro/file/01a2a246-8301-7a23-a126-f0a7fcbb91f9--spread-comparative-statics-in-finite-horizon-portfolio-choice-with-constant-rela",
+   "code": "https://github.com/QuantCodeAutomata/spread-comparative-statics-in-finite-horizon-portfolio-choice-with-constant-r-20261223-094508-920995",
+   "source": "https://arxiv.org/abs/2612.37101v1"
+  },
+  {
+   "id": "01a2a246-818c-7e71-a7fa-9bc791598df6",
+   "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
+   "topics": [
+    "Mathematical Finance",
+    "Pricing of Securities"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-23",
+   "report": "https://qca.limex.pro/file/01a2a246-818c-7e71-a7fa-9bc791598df6--what-is-a-robust-stochastic-volatility-model-measure-changes-martingality-and-a",
+   "code": "https://github.com/QuantCodeAutomata/what-is-a-robust-stochastic-volatility-model-measure-changes-martingality-and-20261223-094451-499709",
+   "source": "https://arxiv.org/abs/2612.36323v1"
+  },
+  {
    "id": "01a29730-5b8c-7aa3-b714-170f7728a6fc",
    "title": "Optimal Insurance Design with an Intractable Claim under Dependence Ambiguity",
    "topics": [
