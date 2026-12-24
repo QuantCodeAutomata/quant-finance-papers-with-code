@@ -1,11 +1,12 @@
 # Portfolio Management papers with Python code
 
-61 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 5 fully reproduced, 52 partially reproduced, 3 not reproduced. Updated 2026-12-23.
+62 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 6 fully reproduced, 52 partially reproduced, 3 not reproduced. Updated 2026-12-24.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking](https://arxiv.org/abs/2612.39081v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/periodic-performance-evaluation-rebalancing-costs-and-fund-risk-taking-20261224-060739-171768) | [report](https://qca.limex.pro/file/01a2a6a3-7686-7a03-a956-e759c029e0ba--periodic-performance-evaluation-rebalancing-costs-and-fund-risk-taking) | 24&nbsp;Dec&nbsp;2026 |
 | [Beyond regulatory VaR: The impact of internal ES on portfolio selection](https://arxiv.org/abs/2612.30892v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/beyond-regulatory-var-the-impact-of-internal-es-on-portfolio-selection-20261221-060243-404073) | [report](https://qca.limex.pro/file/01a29730-5531-7aa0-8030-3796904c1c7b--beyond-regulatory-var-the-impact-of-internal-es-on-portfolio-selection) | 21&nbsp;Dec&nbsp;2026 |
 | [Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance](https://arxiv.org/abs/2612.25190v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/decoupled-schur-allocation-a-two-channel-bridge-between-risk-parity-and-minim-20261217-060602-873106) | [report](https://qca.limex.pro/file/01a28297-2c7b-7503-8496-747b14b81d4d--decoupled-schur-allocation-a-two-channel-bridge-between-risk-parity-and-minimum) | 17&nbsp;Dec&nbsp;2026 |
 | [From statistical risk to trading regret under transaction costs](https://arxiv.org/abs/2612.17402v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/from-statistical-risk-to-trading-regret-under-transaction-costs-20261214-063119-663980) | [report](https://qca.limex.pro/file/01a27323-f1cf-7ae1-9d22-c2aa47d74f2f--from-statistical-risk-to-trading-regret-under-transaction-costs) | 14&nbsp;Dec&nbsp;2026 |

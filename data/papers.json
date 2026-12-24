@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "id": "01a2a6a3-7900-7c91-9001-0a6a98728050",
+   "title": "An Analytic COS Method for Compound Option Valuation",
+   "topics": [
+    "Computational Finance",
+    "Mathematical Finance",
+    "Pricing of Securities"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-24",
+   "report": "https://qca.limex.pro/file/01a2a6a3-7900-7c91-9001-0a6a98728050--an-analytic-cos-method-for-compound-option-valuation",
+   "code": "https://github.com/QuantCodeAutomata/an-analytic-cos-method-for-compound-option-valuation-20261224-060343-879020",
+   "source": "https://arxiv.org/abs/2607.25599v2"
+  },
+  {
+   "id": "01a2a6a3-7859-7f73-bce3-d3c8761f2204",
+   "title": "Short-horizon Duesenberry Equilibrium",
+   "topics": [
+    "Mathematical Finance"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-24",
+   "report": "https://qca.limex.pro/file/01a2a6a3-7859-7f73-bce3-d3c8761f2204--short-horizon-duesenberry-equilibrium",
+   "code": "https://github.com/QuantCodeAutomata/short-horizon-duesenberry-equilibrium-20261224-060919-702514",
+   "source": "https://arxiv.org/abs/2603.16108v4"
+  },
+  {
+   "id": "01a2a6a3-7775-7051-9f5c-252a054311fd",
+   "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+   "topics": [
+    "Trading and Market Microstructure"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-24",
+   "report": "https://qca.limex.pro/file/01a2a6a3-7775-7051-9f5c-252a054311fd--loss-versus-rebalancing-for-proprietary-amms-a-local-time-comparison-with-consta",
+   "code": "https://github.com/QuantCodeAutomata/loss-versus-rebalancing-for-proprietary-amms-a-local-time-comparison-with-con-20261224-060231-063303",
+   "source": "https://arxiv.org/abs/2612.39489v1"
+  },
+  {
+   "id": "01a2a6a3-7686-7a03-a956-e759c029e0ba",
+   "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
+   "topics": [
+    "Portfolio Management"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-24",
+   "report": "https://qca.limex.pro/file/01a2a6a3-7686-7a03-a956-e759c029e0ba--periodic-performance-evaluation-rebalancing-costs-and-fund-risk-taking",
+   "code": "https://github.com/QuantCodeAutomata/periodic-performance-evaluation-rebalancing-costs-and-fund-risk-taking-20261224-060739-171768",
+   "source": "https://arxiv.org/abs/2612.39081v1"
+  },
+  {
+   "id": "01a2a6a3-73ef-7ee3-837b-a40e4518b110",
+   "title": "Distance to Drift for Financial Boundary Monitoring",
+   "topics": [
+    "Risk Management"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-24",
+   "report": "https://qca.limex.pro/file/01a2a6a3-73ef-7ee3-837b-a40e4518b110--distance-to-drift-for-financial-boundary-monitoring",
+   "code": "https://github.com/QuantCodeAutomata/distance-to-drift-for-financial-boundary-monitoring-20261224-060425-328300",
+   "source": "https://arxiv.org/abs/2612.39067v1"
+  },
   {
    "id": "01a2a246-8646-79b0-9e06-b3c1c598979a",
    "title": "When Does Averaging Across Scales Work? Estimating the Leverage Effect under Dependent Noise",
@@ -4389,19 +4456,6 @@
    "source": "https://arxiv.org/abs/2506.14614v2"
   },
   {
-   "id": "019ffedb-fb61-75a3-89c7-399ba69d5a55",
-   "title": "Short-horizon Duesenberry Equilibrium",
-   "topics": [
-    "Mathematical Finance"
-   ],
-   "verdict": "Partially reproduced",
-   "confidence": "High",
-   "analysed": "2026-08-14",
-   "report": "https://qca.limex.pro/file/019ffedb-fb61-75a3-89c7-399ba69d5a55--short-horizon-duesenberry-equilibrium",
-   "code": "https://github.com/QuantCodeAutomata/qca-synthetic-theorem-validation-of-short-horizon-dues",
-   "source": "https://arxiv.org/abs/2603.16108v3"
-  },
-  {
    "id": "019ff9b5-8c9b-7213-871c-b490daead861",
    "title": "Term structure shapes in the Hull-White model with Svensson-parameterized initial yield curves",
    "topics": [
@@ -4826,21 +4880,6 @@
    "report": "https://qca.limex.pro/file/019fac76-4594-7de0-b5da-0e5b4f986d9e--long-memory-garch-via-a-two-dimensional-markov-chain",
    "code": "https://github.com/QuantCodeAutomata/qca-numerical-stability-diagnostics-for-lm-garch-via-t",
    "source": "https://arxiv.org/abs/2607.25189v1"
-  },
-  {
-   "id": "019fac76-4463-7071-a220-48d7dad1ded0",
-   "title": "An Analytic COS Method for Compound Option Valuation",
-   "topics": [
-    "Computational Finance",
-    "Mathematical Finance",
-    "Pricing of Securities"
-   ],
-   "verdict": "Partially reproduced",
-   "confidence": "High",
-   "analysed": "2026-07-29",
-   "report": "https://qca.limex.pro/file/019fac76-4463-7071-a220-48d7dad1ded0--an-analytic-cos-method-for-compound-option-valuation",
-   "code": "https://github.com/QuantCodeAutomata/qca-black-scholes-two-stage-call-on-call-validation-an",
-   "source": "https://arxiv.org/abs/2607.25599v1"
   },
   {
    "id": "019fac76-43a5-71b2-af4c-c96d514b9609",

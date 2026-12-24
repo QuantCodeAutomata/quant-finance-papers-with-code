@@ -1,6 +1,6 @@
 # Economics papers with Python code
 
-3 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 1 fully reproduced, 1 partially reproduced, 1 not reproduced. Updated 2026-12-23.
+3 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 1 fully reproduced, 1 partially reproduced, 1 not reproduced. Updated 2026-12-24.
 
 [All topics and how to read the verdicts](../README.md)
 
