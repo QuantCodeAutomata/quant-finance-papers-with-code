@@ -1,11 +1,12 @@
 # Mathematical Finance papers with Python code
 
-227 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 53 fully reproduced, 170 partially reproduced, 3 not reproduced. Updated 2026-12-24.
+228 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 53 fully reproduced, 171 partially reproduced, 3 not reproduced. Updated 2026-12-25.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices](https://arxiv.org/abs/2612.40219v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/maximum-likelihood-value-a-currency-independent-standard-of-value-from-relati-20261225-080144-577591) | [report](https://qca.limex.pro/file/01a2ac36-b0ac-7f22-a704-ce7e2bd97b0b--maximum-likelihood-value-a-currency-independent-standard-of-value-from-relative) | 25&nbsp;Dec&nbsp;2026 |
 | [An Analytic COS Method for Compound Option Valuation](https://arxiv.org/abs/2607.25599v2) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/an-analytic-cos-method-for-compound-option-valuation-20261224-060343-879020) | [report](https://qca.limex.pro/file/01a2a6a3-7900-7c91-9001-0a6a98728050--an-analytic-cos-method-for-compound-option-valuation) | 24&nbsp;Dec&nbsp;2026 |
 | [Short-horizon Duesenberry Equilibrium](https://arxiv.org/abs/2603.16108v4) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/short-horizon-duesenberry-equilibrium-20261224-060919-702514) | [report](https://qca.limex.pro/file/01a2a6a3-7859-7f73-bce3-d3c8761f2204--short-horizon-duesenberry-equilibrium) | 24&nbsp;Dec&nbsp;2026 |
 | [Concealed instability in an extended Ornstein-Uhlenbeck process](https://arxiv.org/abs/2612.37585v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/concealed-instability-in-an-extended-ornsteinuhlenbeck-process-20261223-094250-736568) | [report](https://qca.limex.pro/file/01a2a246-848d-72a1-a75e-d9ab6579302b--concealed-instability-in-an-extended-ornstein-uhlenbeck-process) | 23&nbsp;Dec&nbsp;2026 |

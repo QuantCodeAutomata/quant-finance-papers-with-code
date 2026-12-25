@@ -1,13 +1,13 @@
 # Quant Finance Papers with Code
 
-**435 quantitative finance research papers, each with Python code that replicates it and a verdict on how closely the results match.** The papers come mostly from arXiv q-fin.
+**440 quantitative finance research papers, each with Python code that replicates it and a verdict on how closely the results match.** The papers come mostly from arXiv q-fin.
 
-The replications are produced by [QuantCode Automata (QCA)](https://limex.pro/qca), an AI agent by Lime Fintech that turns quantitative finance research papers into tested, documented, runnable Python code and reports how closely the results match. This list is maintained by the QCA team and updated automatically. Last change: 2026-12-24.
+The replications are produced by [QuantCode Automata (QCA)](https://limex.pro/qca), an AI agent by Lime Fintech that turns quantitative finance research papers into tested, documented, runnable Python code and reports how closely the results match. This list is maintained by the QCA team and updated automatically. Last change: 2026-12-25.
 
 | Verdict | Papers |
 | --- | ---: |
 | Fully reproduced | 69 |
-| Partially reproduced | 353 |
+| Partially reproduced | 358 |
 | Not reproduced | 10 |
 | Inconclusive | 3 |
 
@@ -17,10 +17,10 @@ A paper with several topics is listed under each of them.
 
 | Topic | Papers | Fully | Partially | Not | Inconclusive |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Mathematical Finance](topics/mathematical-finance.md) | 227 | 53 | 170 | 3 | 1 |
-| [Risk Management](topics/risk-management.md) | 102 | 20 | 81 | 1 | 0 |
-| [Portfolio Management](topics/portfolio-management.md) | 62 | 6 | 52 | 3 | 1 |
-| [Statistical Finance](topics/statistical-finance.md) | 58 | 1 | 52 | 4 | 1 |
+| [Mathematical Finance](topics/mathematical-finance.md) | 228 | 53 | 171 | 3 | 1 |
+| [Risk Management](topics/risk-management.md) | 104 | 20 | 83 | 1 | 0 |
+| [Portfolio Management](topics/portfolio-management.md) | 66 | 6 | 56 | 3 | 1 |
+| [Statistical Finance](topics/statistical-finance.md) | 62 | 1 | 56 | 4 | 1 |
 | [Computational Finance](topics/computational-finance.md) | 57 | 5 | 50 | 2 | 0 |
 | [Pricing of Securities](topics/pricing-of-securities.md) | 52 | 7 | 43 | 2 | 0 |
 | [Trading and Market Microstructure](topics/trading-and-market-microstructure.md) | 46 | 7 | 37 | 1 | 1 |

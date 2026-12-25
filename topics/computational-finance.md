@@ -1,6 +1,6 @@
 # Computational Finance papers with Python code
 
-57 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 5 fully reproduced, 50 partially reproduced, 2 not reproduced. Updated 2026-12-24.
+57 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 5 fully reproduced, 50 partially reproduced, 2 not reproduced. Updated 2026-12-25.
 
 [All topics and how to read the verdicts](../README.md)
 

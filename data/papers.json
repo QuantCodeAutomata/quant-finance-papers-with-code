@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "id": "01a2ac36-b73b-7191-92cc-53ec07cdb2b9",
+   "title": "Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios",
+   "topics": [
+    "Portfolio Management"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-25",
+   "report": "https://qca.limex.pro/file/01a2ac36-b73b-7191-92cc-53ec07cdb2b9--decision-aware-evaluation-of-covariance-estimators-under-heavy-tails-with-applic",
+   "code": "https://github.com/QuantCodeAutomata/decision-aware-evaluation-of-covariance-estimators-under-heavy-tails-with-app-20261225-080425-892730",
+   "source": "https://arxiv.org/abs/2606.27462v2"
+  },
+  {
+   "id": "01a2ac36-b688-7e70-8933-174e5f1ebacf",
+   "title": "Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds",
+   "topics": [
+    "Portfolio Management",
+    "Statistical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-25",
+   "report": "https://qca.limex.pro/file/01a2ac36-b688-7e70-8933-174e5f1ebacf--similar-returns-similar-holdings-a-partial-membership-approach-to-comparing-mutu",
+   "code": "https://github.com/QuantCodeAutomata/similar-returns-similar-holdings-a-partial-membership-approach-to-comparing-m-20261225-080303-573392",
+   "source": "https://arxiv.org/abs/2612.41277v1"
+  },
+  {
+   "id": "01a2ac36-b5a2-7670-8ad8-2a6052befe53",
+   "title": "Thermodynamics of Asset Allocation",
+   "topics": [
+    "Portfolio Management",
+    "Risk Management",
+    "Statistical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "Low",
+   "analysed": "2026-12-25",
+   "report": "https://qca.limex.pro/file/01a2ac36-b5a2-7670-8ad8-2a6052befe53--thermodynamics-of-asset-allocation",
+   "code": "https://github.com/QuantCodeAutomata/thermodynamics-of-asset-allocation-20261225-080212-260263",
+   "source": "https://arxiv.org/abs/2612.41262v1"
+  },
+  {
+   "id": "01a2ac36-b1ec-7ab1-b1bb-a19088c3a440",
+   "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+   "topics": [
+    "Risk Management",
+    "Portfolio Management",
+    "Statistical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-25",
+   "report": "https://qca.limex.pro/file/01a2ac36-b1ec-7ab1-b1bb-a19088c3a440--which-covariance-errors-matter-for-interest-rate-hedging-evidence-from-yield-cur",
+   "code": "https://github.com/QuantCodeAutomata/which-covariance-errors-matter-for-interest-rate-hedging-evidence-from-yield-20261225-080321-792579",
+   "source": "https://arxiv.org/abs/2612.40368v1"
+  },
+  {
+   "id": "01a2ac36-b0ac-7f22-a704-ce7e2bd97b0b",
+   "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+   "topics": [
+    "Statistical Finance",
+    "Mathematical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-25",
+   "report": "https://qca.limex.pro/file/01a2ac36-b0ac-7f22-a704-ce7e2bd97b0b--maximum-likelihood-value-a-currency-independent-standard-of-value-from-relative",
+   "code": "https://github.com/QuantCodeAutomata/maximum-likelihood-value-a-currency-independent-standard-of-value-from-relati-20261225-080144-577591",
+   "source": "https://arxiv.org/abs/2612.40219v1"
+  },
   {
    "id": "01a2a6a3-7900-7c91-9001-0a6a98728050",
    "title": "An Analytic COS Method for Compound Option Valuation",

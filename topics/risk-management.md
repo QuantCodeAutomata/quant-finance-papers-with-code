@@ -1,11 +1,13 @@
 # Risk Management papers with Python code
 
-102 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 20 fully reproduced, 81 partially reproduced, 1 not reproduced. Updated 2026-12-24.
+104 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 20 fully reproduced, 83 partially reproduced, 1 not reproduced. Updated 2026-12-25.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Thermodynamics of Asset Allocation](https://arxiv.org/abs/2612.41262v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/thermodynamics-of-asset-allocation-20261225-080212-260263) | [report](https://qca.limex.pro/file/01a2ac36-b5a2-7670-8ad8-2a6052befe53--thermodynamics-of-asset-allocation) | 25&nbsp;Dec&nbsp;2026 |
+| [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/which-covariance-errors-matter-for-interest-rate-hedging-evidence-from-yield-20261225-080321-792579) | [report](https://qca.limex.pro/file/01a2ac36-b1ec-7ab1-b1bb-a19088c3a440--which-covariance-errors-matter-for-interest-rate-hedging-evidence-from-yield-cur) | 25&nbsp;Dec&nbsp;2026 |
 | [Distance to Drift for Financial Boundary Monitoring](https://arxiv.org/abs/2612.39067v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/distance-to-drift-for-financial-boundary-monitoring-20261224-060425-328300) | [report](https://qca.limex.pro/file/01a2a6a3-73ef-7ee3-837b-a40e4518b110--distance-to-drift-for-financial-boundary-monitoring) | 24&nbsp;Dec&nbsp;2026 |
 | [Beyond regulatory VaR: The impact of internal ES on portfolio selection](https://arxiv.org/abs/2612.30892v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/beyond-regulatory-var-the-impact-of-internal-es-on-portfolio-selection-20261221-060243-404073) | [report](https://qca.limex.pro/file/01a29730-5531-7aa0-8030-3796904c1c7b--beyond-regulatory-var-the-impact-of-internal-es-on-portfolio-selection) | 21&nbsp;Dec&nbsp;2026 |
 | [Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance](https://arxiv.org/abs/2612.25190v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/decoupled-schur-allocation-a-two-channel-bridge-between-risk-parity-and-minim-20261217-060602-873106) | [report](https://qca.limex.pro/file/01a28297-2c7b-7503-8496-747b14b81d4d--decoupled-schur-allocation-a-two-channel-bridge-between-risk-parity-and-minimum) | 17&nbsp;Dec&nbsp;2026 |

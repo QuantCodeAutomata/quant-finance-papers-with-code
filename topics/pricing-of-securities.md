@@ -1,6 +1,6 @@
 # Pricing of Securities papers with Python code
 
-52 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 43 partially reproduced, 2 not reproduced. Updated 2026-12-24.
+52 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 43 partially reproduced, 2 not reproduced. Updated 2026-12-25.
 
 [All topics and how to read the verdicts](../README.md)
 
