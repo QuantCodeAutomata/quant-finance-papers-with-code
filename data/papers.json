@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "id": "01a2c58a-3458-7ed0-855d-b841412f122c",
+   "title": "Convergence Rates for Portfolio Turnpikes in Stochastic Factor Models",
+   "topics": [
+    "Portfolio Management"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-30",
+   "report": "https://qca.limex.pro/file/01a2c58a-3458-7ed0-855d-b841412f122c--convergence-rates-for-portfolio-turnpikes-in-stochastic-factor-models",
+   "code": "https://github.com/QuantCodeAutomata/convergence-rates-for-portfolio-turnpikes-in-stochastic-factor-models-20261230-060412-987066",
+   "source": "https://arxiv.org/abs/2512.00346v2"
+  },
+  {
+   "id": "01a2c58a-33a1-72d2-a9c1-9cffe8f0e83c",
+   "title": "An actuarial index based on above the mean relationships between Value at Risk and Expected Shortfall",
+   "topics": [
+    "Risk Management"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-30",
+   "report": "https://qca.limex.pro/file/01a2c58a-33a1-72d2-a9c1-9cffe8f0e83c--an-actuarial-index-based-on-above-the-mean-relationships-between-value-at-risk-a",
+   "code": "https://github.com/QuantCodeAutomata/an-actuarial-index-based-on-above-the-mean-relationships-between-value-at-ris-20261230-060631-825081",
+   "source": "https://arxiv.org/abs/2507.13562v3"
+  },
+  {
+   "id": "01a2c58a-321a-73c0-8de9-2143bb5e31eb",
+   "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
+   "topics": [
+    "Risk Management"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-30",
+   "report": "https://qca.limex.pro/file/01a2c58a-321a-73c0-8de9-2143bb5e31eb--same-pairwise-distributions-different-portfolio-tail-risk-bounding-expected-shor",
+   "code": "https://github.com/QuantCodeAutomata/same-pairwise-distributions-different-portfolio-tail-risk-bounding-expected-s-20261230-060653-440029",
+   "source": "https://arxiv.org/abs/2612.45625v1"
+  },
+  {
+   "id": "01a2c58a-314e-7a41-9a4e-8a7db1386fbc",
+   "title": "Apparent predictability and hidden dynamics of imperfectly observed valuation gaps",
+   "topics": [
+    "Portfolio Management"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "Medium",
+   "analysed": "2026-12-30",
+   "report": "https://qca.limex.pro/file/01a2c58a-314e-7a41-9a4e-8a7db1386fbc--apparent-predictability-and-hidden-dynamics-of-imperfectly-observed-valuation-ga",
+   "code": "https://github.com/QuantCodeAutomata/apparent-predictability-and-hidden-dynamics-of-imperfectly-observed-valuation-20261230-060347-773335",
+   "source": "https://arxiv.org/abs/2612.46849v1"
+  },
+  {
+   "id": "01a2c58a-2f77-79f1-a97b-2fe83f0cfd14",
+   "title": "Optimal ratcheting of dividends in a regime-switching Brownian risk model",
+   "topics": [
+    "Mathematical Finance"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-30",
+   "report": "https://qca.limex.pro/file/01a2c58a-2f77-79f1-a97b-2fe83f0cfd14--optimal-ratcheting-of-dividends-in-a-regime-switching-brownian-risk-model",
+   "code": "https://github.com/QuantCodeAutomata/optimal-ratcheting-of-dividends-in-a-regime-switching-brownian-risk-model-20261230-060302-881895",
+   "source": "https://arxiv.org/abs/2612.46208v1"
+  },
   {
    "id": "01a2ac36-b73b-7191-92cc-53ec07cdb2b9",
    "title": "Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios",
@@ -636,6 +701,24 @@
    "report": "https://qca.limex.pro/file/01a25e8a-7527-7d43-998e-3307cf73a463--portfolio-risk-measurement-and-optimization-based-on-gaussian-mixture-models",
    "code": "https://github.com/QuantCodeAutomata/portfolio-risk-measurement-and-optimization-based-on-gaussian-mixture-models-20261210-061419-683845",
    "source": "https://arxiv.org/abs/2612.14586v1"
+  },
+  {
+   "id": "01a25c09-1a02-72b3-89f9-cd4e10009ec8",
+   "title": "Buffett’s Alpha",
+   "topics": [
+    "Computational Finance",
+    "General Finance",
+    "Mathematical Finance",
+    "Portfolio Management",
+    "Statistical Finance",
+    "Trading and Market Microstructure"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-09",
+   "report": "https://qca.limex.pro/file/01a25c09-1a02-72b3-89f9-cd4e10009ec8--buffetts-alpha",
+   "code": "https://github.com/QuantCodeAutomata/buffetts-alpha-20261209-182701-239632",
+   "source": null
   },
   {
    "id": "01a25963-fb13-7ca3-89c2-34867a0c6c85",
