@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "id": "01a2cab0-337d-7f13-9ea1-5e516715e87c",
+   "title": "Extended State-dependent Hawkes Process for Limit Order Books: Mathematical Foundation and the Reproduction of Volatility Signature Plots",
+   "topics": [
+    "Mathematical Finance",
+    "Trading and Market Microstructure"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "Medium",
+   "analysed": "2026-12-31",
+   "report": "https://qca.limex.pro/file/01a2cab0-337d-7f13-9ea1-5e516715e87c--extended-state-dependent-hawkes-process-for-limit-order-books-mathematical-found",
+   "code": "https://github.com/QuantCodeAutomata/extended-state-dependent-hawkes-process-for-limit-order-books-mathematical-fo-20261231-061101-296530",
+   "source": "https://arxiv.org/abs/2604.23961v4"
+  },
+  {
+   "id": "01a2cab0-31aa-7ca0-bede-1e2b7444d967",
+   "title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
+   "topics": [
+    "Mathematical Finance"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-31",
+   "report": "https://qca.limex.pro/file/01a2cab0-31aa-7ca0-bede-1e2b7444d967--optimal-minting-and-redemption-of-the-ethena-yield-bearing-stablecoin",
+   "code": "https://github.com/QuantCodeAutomata/optimal-minting-and-redemption-of-the-ethena-yield-bearing-stablecoin-20261231-060846-301443",
+   "source": "https://arxiv.org/abs/2612.11941v2"
+  },
+  {
+   "id": "01a2cab0-30fd-77b0-a74e-275298cb18b6",
+   "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+   "topics": [
+    "Statistical Finance",
+    "Risk Management"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-31",
+   "report": "https://qca.limex.pro/file/01a2cab0-30fd-77b0-a74e-275298cb18b6--tail-weight-beyond-volatility-the-lepto-ratio-of-u-s-daily-stock-returns-1926-20",
+   "code": "https://github.com/QuantCodeAutomata/tail-weight-beyond-volatility-the-lepto-ratio-of-u-s-daily-stock-returns-1926-20261231-060526-546631",
+   "source": "https://arxiv.org/abs/2612.48842v1"
+  },
+  {
+   "id": "01a2cab0-304b-7833-96bb-5323999d8e0c",
+   "title": "Swing options under waiting constraints",
+   "topics": [
+    "Mathematical Finance"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2026-12-31",
+   "report": "https://qca.limex.pro/file/01a2cab0-304b-7833-96bb-5323999d8e0c--swing-options-under-waiting-constraints",
+   "code": "https://github.com/QuantCodeAutomata/swing-options-under-waiting-constraints-20261231-060510-014225",
+   "source": "https://arxiv.org/abs/2612.48194v1"
+  },
+  {
+   "id": "01a2cab0-2f52-7c80-80fb-c94599b871c1",
+   "title": "The Price of Protection Against Adverse Residual Correlations",
+   "topics": [
+    "Portfolio Management"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "Medium",
+   "analysed": "2026-12-31",
+   "report": "https://qca.limex.pro/file/01a2cab0-2f52-7c80-80fb-c94599b871c1--the-price-of-protection-against-adverse-residual-correlations",
+   "code": "https://github.com/QuantCodeAutomata/the-price-of-protection-against-adverse-residual-correlations-20261231-060728-044845",
+   "source": "https://arxiv.org/abs/2612.47527v1"
+  },
   {
    "id": "01a2c58a-3458-7ed0-855d-b841412f122c",
    "title": "Convergence Rates for Portfolio Turnpikes in Stochastic Factor Models",
@@ -772,19 +839,6 @@
    "report": "https://qca.limex.pro/file/01a25963-f7b6-70b3-8aee-fcbda6442855--fractional-distributions-and-polynomially-tilted-stable-law",
    "code": "https://github.com/QuantCodeAutomata/fractional-distributions-and-polynomially-tilted-stable-law-20261209-064654-570002",
    "source": "https://arxiv.org/abs/2612.12082v1"
-  },
-  {
-   "id": "01a25963-f63d-7872-ad72-36648619f36e",
-   "title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
-   "topics": [
-    "Mathematical Finance"
-   ],
-   "verdict": "Fully reproduced",
-   "confidence": "High",
-   "analysed": "2026-12-09",
-   "report": "https://qca.limex.pro/file/01a25963-f63d-7872-ad72-36648619f36e--optimal-minting-and-redemption-of-the-ethena-yield-bearing-stablecoin",
-   "code": "https://github.com/QuantCodeAutomata/optimal-minting-and-redemption-of-the-ethena-yield-bearing-stablecoin-20261209-061531-585419",
-   "source": "https://arxiv.org/abs/2612.11941v1"
   },
   {
    "id": "01a24f17-3906-7963-bb98-05e57c30928c",

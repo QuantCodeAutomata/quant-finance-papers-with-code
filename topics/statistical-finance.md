@@ -1,11 +1,12 @@
 # Statistical Finance papers with Python code
 
-63 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 2 fully reproduced, 56 partially reproduced, 4 not reproduced. Updated 2026-12-30.
+64 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 3 fully reproduced, 56 partially reproduced, 4 not reproduced. Updated 2026-12-31.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026](https://arxiv.org/abs/2612.48842v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/tail-weight-beyond-volatility-the-lepto-ratio-of-u-s-daily-stock-returns-1926-20261231-060526-546631) | [report](https://qca.limex.pro/file/01a2cab0-30fd-77b0-a74e-275298cb18b6--tail-weight-beyond-volatility-the-lepto-ratio-of-u-s-daily-stock-returns-1926-20) | 31&nbsp;Dec&nbsp;2026 |
 | [Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds](https://arxiv.org/abs/2612.41277v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/similar-returns-similar-holdings-a-partial-membership-approach-to-comparing-m-20261225-080303-573392) | [report](https://qca.limex.pro/file/01a2ac36-b688-7e70-8933-174e5f1ebacf--similar-returns-similar-holdings-a-partial-membership-approach-to-comparing-mutu) | 25&nbsp;Dec&nbsp;2026 |
 | [Thermodynamics of Asset Allocation](https://arxiv.org/abs/2612.41262v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/thermodynamics-of-asset-allocation-20261225-080212-260263) | [report](https://qca.limex.pro/file/01a2ac36-b5a2-7670-8ad8-2a6052befe53--thermodynamics-of-asset-allocation) | 25&nbsp;Dec&nbsp;2026 |
 | [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/which-covariance-errors-matter-for-interest-rate-hedging-evidence-from-yield-20261225-080321-792579) | [report](https://qca.limex.pro/file/01a2ac36-b1ec-7ab1-b1bb-a19088c3a440--which-covariance-errors-matter-for-interest-rate-hedging-evidence-from-yield-cur) | 25&nbsp;Dec&nbsp;2026 |

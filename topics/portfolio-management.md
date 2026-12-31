@@ -1,11 +1,12 @@
 # Portfolio Management papers with Python code
 
-69 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 58 partially reproduced, 3 not reproduced. Updated 2026-12-30.
+70 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 59 partially reproduced, 3 not reproduced. Updated 2026-12-31.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [The Price of Protection Against Adverse Residual Correlations](https://arxiv.org/abs/2612.47527v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/the-price-of-protection-against-adverse-residual-correlations-20261231-060728-044845) | [report](https://qca.limex.pro/file/01a2cab0-2f52-7c80-80fb-c94599b871c1--the-price-of-protection-against-adverse-residual-correlations) | 31&nbsp;Dec&nbsp;2026 |
 | [Convergence Rates for Portfolio Turnpikes in Stochastic Factor Models](https://arxiv.org/abs/2512.00346v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/convergence-rates-for-portfolio-turnpikes-in-stochastic-factor-models-20261230-060412-987066) | [report](https://qca.limex.pro/file/01a2c58a-3458-7ed0-855d-b841412f122c--convergence-rates-for-portfolio-turnpikes-in-stochastic-factor-models) | 30&nbsp;Dec&nbsp;2026 |
 | [Apparent predictability and hidden dynamics of imperfectly observed valuation gaps](https://arxiv.org/abs/2612.46849v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/apparent-predictability-and-hidden-dynamics-of-imperfectly-observed-valuation-20261230-060347-773335) | [report](https://qca.limex.pro/file/01a2c58a-314e-7a41-9a4e-8a7db1386fbc--apparent-predictability-and-hidden-dynamics-of-imperfectly-observed-valuation-ga) | 30&nbsp;Dec&nbsp;2026 |
 | [Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios](https://arxiv.org/abs/2606.27462v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/decision-aware-evaluation-of-covariance-estimators-under-heavy-tails-with-app-20261225-080425-892730) | [report](https://qca.limex.pro/file/01a2ac36-b73b-7191-92cc-53ec07cdb2b9--decision-aware-evaluation-of-covariance-estimators-under-heavy-tails-with-applic) | 25&nbsp;Dec&nbsp;2026 |

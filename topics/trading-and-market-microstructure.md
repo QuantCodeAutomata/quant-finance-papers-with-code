@@ -1,11 +1,12 @@
 # Trading and Market Microstructure papers with Python code
 
-47 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 8 fully reproduced, 37 partially reproduced, 1 not reproduced. Updated 2026-12-30.
+48 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 8 fully reproduced, 38 partially reproduced, 1 not reproduced. Updated 2026-12-31.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Extended State-dependent Hawkes Process for Limit Order Books: Mathematical Foundation and the Reproduction of Volatility Signature Plots](https://arxiv.org/abs/2604.23961v4) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/extended-state-dependent-hawkes-process-for-limit-order-books-mathematical-fo-20261231-061101-296530) | [report](https://qca.limex.pro/file/01a2cab0-337d-7f13-9ea1-5e516715e87c--extended-state-dependent-hawkes-process-for-limit-order-books-mathematical-found) | 31&nbsp;Dec&nbsp;2026 |
 | [Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers](https://arxiv.org/abs/2612.39489v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/loss-versus-rebalancing-for-proprietary-amms-a-local-time-comparison-with-con-20261224-060231-063303) | [report](https://qca.limex.pro/file/01a2a6a3-7775-7051-9f5c-252a054311fd--loss-versus-rebalancing-for-proprietary-amms-a-local-time-comparison-with-consta) | 24&nbsp;Dec&nbsp;2026 |
 | [A Kyle-Back mean-field model with a large population of insiders](https://arxiv.org/abs/2612.30973v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/a-kyle-back-mean-field-model-with-a-large-population-of-insiders-20261221-060303-922711) | [report](https://qca.limex.pro/file/01a29730-56d9-7361-8baf-84a4d3201935--a-kyle-back-mean-field-model-with-a-large-population-of-insiders) | 21&nbsp;Dec&nbsp;2026 |
 | [Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility](https://arxiv.org/abs/2612.25661v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/oligopolistic-kyle-models-discrete-time-limits-and-continuous-time-admissibil-20261217-060524-164695) | [report](https://qca.limex.pro/file/01a28297-2dae-7c32-967c-4c8d9833add1--oligopolistic-kyle-models-discrete-time-limits-and-continuous-time-admissibility) | 17&nbsp;Dec&nbsp;2026 |
