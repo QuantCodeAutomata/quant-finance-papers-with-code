@@ -1,6 +1,6 @@
 # Trading and Market Microstructure papers with Python code
 
-48 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 8 fully reproduced, 38 partially reproduced, 1 not reproduced. Updated 2026-12-31.
+48 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 8 fully reproduced, 38 partially reproduced, 1 not reproduced. Updated 2027-01-01.
 
 [All topics and how to read the verdicts](../README.md)
 

@@ -1,11 +1,12 @@
 # Mathematical Finance papers with Python code
 
-232 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 56 fully reproduced, 172 partially reproduced, 3 not reproduced. Updated 2026-12-31.
+233 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 56 fully reproduced, 173 partially reproduced, 3 not reproduced. Updated 2027-01-01.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds](https://arxiv.org/abs/2612.49610v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/volatility-drag-in-short-maturity-options-on-leveraged-exchange-traded-funds-20270101-060626-975666) | [report](https://qca.limex.pro/file/01a2cfd6-8c4d-7dd0-9ff2-05989e74ed88--volatility-drag-in-short-maturity-options-on-leveraged-exchange-traded-funds) | 1&nbsp;Jan&nbsp;2027 |
 | [Extended State-dependent Hawkes Process for Limit Order Books: Mathematical Foundation and the Reproduction of Volatility Signature Plots](https://arxiv.org/abs/2604.23961v4) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/extended-state-dependent-hawkes-process-for-limit-order-books-mathematical-fo-20261231-061101-296530) | [report](https://qca.limex.pro/file/01a2cab0-337d-7f13-9ea1-5e516715e87c--extended-state-dependent-hawkes-process-for-limit-order-books-mathematical-found) | 31&nbsp;Dec&nbsp;2026 |
 | [Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin](https://arxiv.org/abs/2612.11941v2) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/optimal-minting-and-redemption-of-the-ethena-yield-bearing-stablecoin-20261231-060846-301443) | [report](https://qca.limex.pro/file/01a2cab0-31aa-7ca0-bede-1e2b7444d967--optimal-minting-and-redemption-of-the-ethena-yield-bearing-stablecoin) | 31&nbsp;Dec&nbsp;2026 |
 | [Swing options under waiting constraints](https://arxiv.org/abs/2612.48194v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/swing-options-under-waiting-constraints-20261231-060510-014225) | [report](https://qca.limex.pro/file/01a2cab0-304b-7833-96bb-5323999d8e0c--swing-options-under-waiting-constraints) | 31&nbsp;Dec&nbsp;2026 |

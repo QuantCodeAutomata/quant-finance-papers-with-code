@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "id": "01a2cfd6-8ec1-79f0-bae8-2259e4120479",
+   "title": "Stability of Linear Models Under Temporal Aggregation",
+   "topics": [
+    "Statistical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2027-01-01",
+   "report": "https://qca.limex.pro/file/01a2cfd6-8ec1-79f0-bae8-2259e4120479--stability-of-linear-models-under-temporal-aggregation",
+   "code": "https://github.com/QuantCodeAutomata/stability-of-linear-models-under-temporal-aggregation-20270101-060636-234580",
+   "source": "https://arxiv.org/abs/2612.50470v1"
+  },
+  {
+   "id": "01a2cfd6-8e0e-7dd3-8b7d-265521ff3ca7",
+   "title": "IID diversification and convexity of risk measures",
+   "topics": [
+    "Risk Management"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2027-01-01",
+   "report": "https://qca.limex.pro/file/01a2cfd6-8e0e-7dd3-8b7d-265521ff3ca7--iid-diversification-and-convexity-of-risk-measures",
+   "code": "https://github.com/QuantCodeAutomata/iid-diversification-and-convexity-of-risk-measures-20270101-060321-080602",
+   "source": "https://arxiv.org/abs/2612.50212v1"
+  },
+  {
+   "id": "01a2cfd6-8d49-7e81-88ad-605fee6a3820",
+   "title": "Risk and ambiguity in linear credibility",
+   "topics": [
+    "Risk Management"
+   ],
+   "verdict": "Fully reproduced",
+   "confidence": "High",
+   "analysed": "2027-01-01",
+   "report": "https://qca.limex.pro/file/01a2cfd6-8d49-7e81-88ad-605fee6a3820--risk-and-ambiguity-in-linear-credibility",
+   "code": "https://github.com/QuantCodeAutomata/risk-and-ambiguity-in-linear-credibility-20270101-060423-757339",
+   "source": "https://arxiv.org/abs/2612.49758v1"
+  },
+  {
+   "id": "01a2cfd6-8c4d-7dd0-9ff2-05989e74ed88",
+   "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
+   "topics": [
+    "Pricing of Securities",
+    "Mathematical Finance"
+   ],
+   "verdict": "Partially reproduced",
+   "confidence": "High",
+   "analysed": "2027-01-01",
+   "report": "https://qca.limex.pro/file/01a2cfd6-8c4d-7dd0-9ff2-05989e74ed88--volatility-drag-in-short-maturity-options-on-leveraged-exchange-traded-funds",
+   "code": "https://github.com/QuantCodeAutomata/volatility-drag-in-short-maturity-options-on-leveraged-exchange-traded-funds-20270101-060626-975666",
+   "source": "https://arxiv.org/abs/2612.49610v1"
+  },
   {
    "id": "01a2cab0-337d-7f13-9ea1-5e516715e87c",
    "title": "Extended State-dependent Hawkes Process for Limit Order Books: Mathematical Foundation and the Reproduction of Volatility Signature Plots",

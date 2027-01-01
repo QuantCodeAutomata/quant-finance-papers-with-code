@@ -1,11 +1,13 @@
 # Risk Management papers with Python code
 
-107 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 22 fully reproduced, 84 partially reproduced, 1 not reproduced. Updated 2026-12-31.
+109 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 24 fully reproduced, 84 partially reproduced, 1 not reproduced. Updated 2027-01-01.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [IID diversification and convexity of risk measures](https://arxiv.org/abs/2612.50212v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/iid-diversification-and-convexity-of-risk-measures-20270101-060321-080602) | [report](https://qca.limex.pro/file/01a2cfd6-8e0e-7dd3-8b7d-265521ff3ca7--iid-diversification-and-convexity-of-risk-measures) | 1&nbsp;Jan&nbsp;2027 |
+| [Risk and ambiguity in linear credibility](https://arxiv.org/abs/2612.49758v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/risk-and-ambiguity-in-linear-credibility-20270101-060423-757339) | [report](https://qca.limex.pro/file/01a2cfd6-8d49-7e81-88ad-605fee6a3820--risk-and-ambiguity-in-linear-credibility) | 1&nbsp;Jan&nbsp;2027 |
 | [Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026](https://arxiv.org/abs/2612.48842v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/tail-weight-beyond-volatility-the-lepto-ratio-of-u-s-daily-stock-returns-1926-20261231-060526-546631) | [report](https://qca.limex.pro/file/01a2cab0-30fd-77b0-a74e-275298cb18b6--tail-weight-beyond-volatility-the-lepto-ratio-of-u-s-daily-stock-returns-1926-20) | 31&nbsp;Dec&nbsp;2026 |
 | [An actuarial index based on above the mean relationships between Value at Risk and Expected Shortfall](https://arxiv.org/abs/2507.13562v3) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/an-actuarial-index-based-on-above-the-mean-relationships-between-value-at-ris-20261230-060631-825081) | [report](https://qca.limex.pro/file/01a2c58a-33a1-72d2-a9c1-9cffe8f0e83c--an-actuarial-index-based-on-above-the-mean-relationships-between-value-at-risk-a) | 30&nbsp;Dec&nbsp;2026 |
 | [Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity](https://arxiv.org/abs/2612.45625v1) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/same-pairwise-distributions-different-portfolio-tail-risk-bounding-expected-s-20261230-060653-440029) | [report](https://qca.limex.pro/file/01a2c58a-321a-73c0-8de9-2143bb5e31eb--same-pairwise-distributions-different-portfolio-tail-risk-bounding-expected-shor) | 30&nbsp;Dec&nbsp;2026 |

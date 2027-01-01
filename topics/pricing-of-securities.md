@@ -1,11 +1,12 @@
 # Pricing of Securities papers with Python code
 
-52 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 43 partially reproduced, 2 not reproduced. Updated 2026-12-31.
+53 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 44 partially reproduced, 2 not reproduced. Updated 2027-01-01.
 
 [All topics and how to read the verdicts](../README.md)
 
 | Paper | Verdict | Code | Report | Analysed |
 | --- | --- | --- | --- | --- |
+| [Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds](https://arxiv.org/abs/2612.49610v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/volatility-drag-in-short-maturity-options-on-leveraged-exchange-traded-funds-20270101-060626-975666) | [report](https://qca.limex.pro/file/01a2cfd6-8c4d-7dd0-9ff2-05989e74ed88--volatility-drag-in-short-maturity-options-on-leveraged-exchange-traded-funds) | 1&nbsp;Jan&nbsp;2027 |
 | [An Analytic COS Method for Compound Option Valuation](https://arxiv.org/abs/2607.25599v2) | Fully&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/an-analytic-cos-method-for-compound-option-valuation-20261224-060343-879020) | [report](https://qca.limex.pro/file/01a2a6a3-7900-7c91-9001-0a6a98728050--an-analytic-cos-method-for-compound-option-valuation) | 24&nbsp;Dec&nbsp;2026 |
 | [What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method](https://arxiv.org/abs/2612.36323v1) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/what-is-a-robust-stochastic-volatility-model-measure-changes-martingality-and-20261223-094451-499709) | [report](https://qca.limex.pro/file/01a2a246-818c-7e71-a7fa-9bc791598df6--what-is-a-robust-stochastic-volatility-model-measure-changes-martingality-and-a) | 23&nbsp;Dec&nbsp;2026 |
 | [The VIX-Derived Volatility Model: A VIX-first Joint SPX-VIX Framework](https://arxiv.org/abs/2608.01479v2) | Partially&nbsp;reproduced | [code](https://github.com/QuantCodeAutomata/the-vix-derived-volatility-model-a-vix-first-joint-spx-vix-framework-20261221-060733-600459) | [report](https://qca.limex.pro/file/01a29730-5a1e-7613-b867-0360246a5ef3--the-vix-derived-volatility-model-a-vix-first-joint-spx-vix-framework) | 21&nbsp;Dec&nbsp;2026 |

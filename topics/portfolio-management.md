@@ -1,6 +1,6 @@
 # Portfolio Management papers with Python code
 
-70 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 59 partially reproduced, 3 not reproduced. Updated 2026-12-31.
+70 research papers replicated in Python by [QuantCode Automata](https://limex.pro/qca), newest analysis first: 7 fully reproduced, 59 partially reproduced, 3 not reproduced. Updated 2027-01-01.
 
 [All topics and how to read the verdicts](../README.md)
 
